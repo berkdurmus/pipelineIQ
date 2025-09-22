@@ -1,0 +1,19 @@
+{
+  "name": "pipelineiq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptive CI/CD Pipeline Orchestration platform",
+  "workspaces": [
+    "backend",
+    "web"
+  ],
+  "scripts": {
+    "web": "npm --prefix web run dev",
+    "backend": "npm --prefix backend run dev",
+    "build": "npm --prefix web run build && npm --prefix backend run build",
+    "start": "npm --prefix backend run start",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "author": "",
+  "license": "MIT"
+}
